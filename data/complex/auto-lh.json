@@ -1209,6 +1209,19 @@
     ]
   },
   {
+    "complex": "학익1구역 재개발 임대주택(학익SKVIEW)",
+    "sido": "인천",
+    "gu": "미추홀구",
+    "households": 80,
+    "built_year": 2027,
+    "tenure": "임대",
+    "rental_type": "국민임대",
+    "dev": "LH 공공임대",
+    "source_urls": [
+      "https://apis.data.go.kr/B552555/lhLeaseInfo1/lhLeaseInfo1"
+    ]
+  },
+  {
     "complex": "부평SK VIEW 해모로(부개서초교북측구역 재개발(행복))",
     "sido": "인천",
     "gu": "부평구",
@@ -2265,7 +2278,7 @@
     "complex": "고양탄현(일산푸르지오)",
     "sido": "경기",
     "gu": "고양시",
-    "households": 11,
+    "households": 9,
     "built_year": 2026,
     "tenure": "임대",
     "rental_type": "공공임대",
@@ -2577,7 +2590,7 @@
     "complex": "군포당동2 A-3",
     "sido": "경기",
     "gu": "군포시",
-    "households": 8,
+    "households": 6,
     "built_year": 2014,
     "tenure": "임대",
     "rental_type": "공공임대",
@@ -2590,7 +2603,7 @@
     "complex": "군포당동2 S-1",
     "sido": "경기",
     "gu": "군포시",
-    "households": 4,
+    "households": 3,
     "built_year": 2014,
     "tenure": "임대",
     "rental_type": "공공임대",
@@ -3201,7 +3214,7 @@
     "complex": "남양주별가람1-4단지",
     "sido": "경기",
     "gu": "남양주시",
-    "households": 3,
+    "households": 2,
     "built_year": 2026,
     "tenure": "임대",
     "rental_type": "공공임대",
@@ -4371,7 +4384,7 @@
     "complex": "성남여수(06) 2단지",
     "sido": "경기",
     "gu": "성남시",
-    "households": 145,
+    "households": 136,
     "built_year": 2015,
     "tenure": "임대",
     "rental_type": "공공임대",
@@ -4697,6 +4710,19 @@
     "sido": "경기",
     "gu": "수원시",
     "households": 5,
+    "built_year": 2013,
+    "tenure": "임대",
+    "rental_type": "공공임대",
+    "dev": "LH 공공임대",
+    "source_urls": [
+      "https://apis.data.go.kr/B552555/lhLeaseInfo1/lhLeaseInfo1"
+    ]
+  },
+  {
+    "complex": "수원광교62(공임)",
+    "sido": "경기",
+    "gu": "수원시",
+    "households": 2,
     "built_year": 2013,
     "tenure": "임대",
     "rental_type": "공공임대",
@@ -6357,6 +6383,32 @@
     ]
   },
   {
+    "complex": "의왕월암 A-1블록 신혼희망타운 행복주택",
+    "sido": "경기",
+    "gu": "의왕시",
+    "households": 228,
+    "built_year": 2027,
+    "tenure": "임대",
+    "rental_type": "행복주택",
+    "dev": "LH 공공임대",
+    "source_urls": [
+      "https://apis.data.go.kr/B552555/lhLeaseInfo1/lhLeaseInfo1"
+    ]
+  },
+  {
+    "complex": "의왕월암 A-3블록 신혼희망타운 행복주택",
+    "sido": "경기",
+    "gu": "의왕시",
+    "households": 218,
+    "built_year": 2028,
+    "tenure": "임대",
+    "rental_type": "행복주택",
+    "dev": "LH 공공임대",
+    "source_urls": [
+      "https://apis.data.go.kr/B552555/lhLeaseInfo1/lhLeaseInfo1"
+    ]
+  },
+  {
     "complex": "의왕청계2 A1BL 신혼희망타운 행복주택",
     "sido": "경기",
     "gu": "의왕시",
@@ -6581,7 +6633,7 @@
     "complex": "의정부민락2 A-1BL(브라운빌리지14단지)",
     "sido": "경기",
     "gu": "의정부시",
-    "households": 148,
+    "households": 142,
     "built_year": 2016,
     "tenure": "임대",
     "rental_type": "공공임대",
@@ -7686,7 +7738,7 @@
     "complex": "미사강변도시 A16블록(분납)",
     "sido": "경기",
     "gu": "하남시",
-    "households": 21,
+    "households": 18,
     "built_year": 2015,
     "tenure": "임대",
     "rental_type": "공공임대",
@@ -7738,7 +7790,7 @@
     "complex": "하남감일 1단지(10년공임)A1블록",
     "sido": "경기",
     "gu": "하남시",
-    "households": 633,
+    "households": 621,
     "built_year": 2020,
     "tenure": "임대",
     "rental_type": "공공임대",
